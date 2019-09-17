@@ -1,5 +1,3 @@
-Vejlederaftale
-
 ## Vores forventninger til vejleder
 * Vi forventer at vejleder kan hjælpe til og bringe klarhed om vores projekt hvis vi bliver afsporet.
 * Vejledermøde foregår fast tirsdag kl 9:45 i lokale: Ø28-608-3.
