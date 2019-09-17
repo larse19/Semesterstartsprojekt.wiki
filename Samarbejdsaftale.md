@@ -42,7 +42,14 @@
 
 
 **Deadlines**
-Uge nummer og 
+| Uge   	| Mål, aftaler og frister                      	|
+|-------	|----------------------------------------------	|
+| 39    	| Godkendelse af samarbejds- og vejlederaftale 	|
+| 43    	| Programudvikling, første delforløb           	|
+| 47    	| Programudvikling andet delforløb             	|
+| 50    	| Aflevering af kode (12. december)            	|
+| 51    	| Aflevering af rapport (19. december)         	|
+| 01-05 	| Eksamen                                      	|
 
 | Kontaktoplysninger |                                          |
 |--------------------|------------------------------------------|
