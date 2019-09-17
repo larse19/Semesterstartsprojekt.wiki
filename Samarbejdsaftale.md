@@ -42,6 +42,7 @@
 
 
 **Deadlines**
+
 | Uge   	| Mål, aftaler og frister                      	|
 |-------	|----------------------------------------------	|
 | 39    	| Godkendelse af samarbejds- og vejlederaftale 	|
