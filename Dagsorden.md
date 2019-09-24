@@ -3,7 +3,7 @@
 * Færdiggørelse af problemformulering og poster
 
 **Gruppens forberedelse:**
-*Læs kapitel 3 i Projekt og Rapporter om problemformulering
+* Læs kapitel 3 i Projekt og Rapporter om problemformulering
 
 ***
 
