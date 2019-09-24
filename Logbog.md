@@ -1,4 +1,4 @@
-Tirsdag - Projektarbejde 2
+**Tirsdag - Projektarbejde 2**
 * Sted: Ø28-608-3
 * Tidspunkt: 17/09/2019 9:00 - 12
 * Forberedelse til næste gang: 
@@ -12,8 +12,10 @@ Diskuter de 17 verdensmål med vejleder og gruppe.
 Fra næste gang er der en af os der skal være ordstyrer. Vejleder kan godt lide det hele er koblet på github så han kan se alt ved bare at kigge på github. Sende mail med link til github. 
 Kan være vi får mere tid hen af semesteret. Kode relateret ting i samarbejdsaftale nok ikke nødvendigt, men lad det blive. Vigtigt med pauser, og at kunne sprede sig ud. Gerne have aftalerne færdige til fredag så der kan komme respons direkte på næste møde. Sørge for referat bliver skrevet for hvilke beslutninger vi tager og hvad vi har lavet hele dagen, også udover vores møder. På andet semester får vi lavet en rigtig belbin test. Få snakket om gruppeidentitet. Start github op og læg tingene derind og snak om hvordan vi skal samle tingene. Gerne hav aftalerne lagt derind. Hvis vi har tid kig på nogle verdensmål. 
 
+***
 
-Tirsdag - Projektarbejde
+
+**Tirsdag - Projektarbejde**
 
 * Sted: Ø28-608-3
 
@@ -40,3 +42,4 @@ Rapporten er mere vigtig end koden da det er det censor læser inden eksamen så
 Få kigget lidt på samarbejdsaftale og vejlederaftale så det er klar til næste uge.
  
 kejo@mmmi.sdu.dk 
+***
