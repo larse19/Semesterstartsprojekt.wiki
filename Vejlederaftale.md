@@ -3,7 +3,7 @@
 * Vejledermøde foregår fast tirsdag kl 9:45 i lokale: Ø28-608-3.
 * I tilfælde af afbud senest give besked om dette kl 7.00 på den pågældende dag.
 * Vi forventer at vejleder følger med på ændringer i github før vejledermøde.
-* Ved konflikthåndtering må vejleder træde ind og hjælpe med at en beslutning, eller nå frem til en kompromis.
+* Ved konflikthåndtering må vejleder træde ind og hjælpe med at tage en beslutning, eller nå frem til en kompromis.
 
 ## Vejleders forventninger til gruppen
 * Vejleder kan forvente at en ordstyrer står for vejledermødets dagsorden.
