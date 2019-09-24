@@ -8,8 +8,7 @@
 **Dagsorden:** 
 Få godkendt samarbejds- og vejlederaftale. Påbegynde problemformulering og -analyse og idégenerering.
 
-**Tilstede:**
- Lasse, Anders, Samuel, Danny
+**Tilstede:** Lasse, Anders, Samuel, Danny
 
 **Referat:**
 Aftalerne er godkendt. Der er nogle små noter:
