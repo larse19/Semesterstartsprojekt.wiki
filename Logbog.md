@@ -1,21 +1,28 @@
-## Tirsdag - Projektarbejde
-* Sted: Ø28-608-3
-* Tidspunkt: 9:00-
-* Forberedelse: 
-* Dagsorden: Få godkendt samarbejds- og vejlederaftale. Påbegynde problemformulering og -analyse og idégenerering.
-* Tilstede: Lasse, Anders, Samuel, Danny
-* Referat: 
+# Tirsdag 24/09 - Projektarbejde
+**Sted:** Ø28-608-3
+
+**Tidspunkt:** 9:00-
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+Få godkendt samarbejds- og vejlederaftale. Påbegynde problemformulering og -analyse og idégenerering.
+
+**Tilstede:**
+ Lasse, Anders, Samuel, Danny
+
+**Referat:**
 Aftalerne er godkendt. Der er nogle små noter:
-Samarbejdsaftale
-Aftale hvilke værktøjer vi bruger til kommunikation osv.
-Her har vi aftalt discord og messenger
-Behøver ikke nødvendigvis at så i aftalen, men er en god idé
-Konflikthåndtering
-Vejledersamtale
-Altid cc hele gruppen, hvis der sendes mail til vejleder
-Vær mere specifikke omkring hvad vi skal snakke om
-F.eks. bestemte afsnit af rapporten el.
-Konflikthåndtering, hvor vejlederen skal træde ind og hjælpe med at tage en beslutning, eller nå frem til et kompromis.
+* Samarbejdsaftale
+* * Aftale hvilke værktøjer vi bruger til kommunikation osv.
+* * * Her har vi aftalt discord og messenger
+* * * Behøver ikke nødvendigvis at så i aftalen, men er en god idé
+* * * Konflikthåndtering
+* Vejledersamtale
+* * Altid cc hele gruppen, hvis der sendes mail til vejleder
+* * Vær mere specifikke omkring hvad vi skal snakke om
+* * * F.eks. bestemte afsnit af rapporten el.
+* * * Konflikthåndtering, hvor vejlederen skal træde ind og hjælpe med at tage en beslutning, eller nå frem til et kompromis.
 
 Ændre på opstilling af wiki, så logbog og dagsorden står samme sted.
 
@@ -27,7 +34,7 @@ Problemformuleringens “niveau” er vigtig. Hvis den er for “nem” eller �
 
 Projektgrundlaget skal ikke afleveres
 
-**HUSK MAIL OM FREDAGEN**
+HUSK MAIL OM FREDAGEN
 
 Postersession 8/10
 Hvad går det ud på?
@@ -47,7 +54,7 @@ Spilleramme kommer på senere tidspunkt
 
 ***
 
-## Tirsdag - Projektarbejde 2
+**Tirsdag 17/09 - Projektarbejde 2**
 * Sted: Ø28-608-3
 * Tidspunkt: 17/09/2019 9:00 - 12
 * Forberedelse til næste gang: 
@@ -64,7 +71,7 @@ Kan være vi får mere tid hen af semesteret. Kode relateret ting i samarbejdsaf
 ***
 
 
-## Tirsdag - Projektarbejde
+**Tirsdag 10/09 - Projektarbejde**
 
 * Sted: Ø28-608-3
 
