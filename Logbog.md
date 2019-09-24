@@ -1,3 +1,52 @@
+**Tirsdag - Projektarbejde
+*Sted: Ø28-608-3
+*Tidspunkt: 9:00-
+*Forberedelse: 
+*Dagsorden: Få godkendt samarbejds- og vejlederaftale. Påbegynde problemformulering og -analyse og idégenerering.
+*Tilstede: Lasse, Anders, Samuel, Danny
+*Referat: 
+Aftalerne er godkendt. Der er nogle små noter:
+Samarbejdsaftale
+Aftale hvilke værktøjer vi bruger til kommunikation osv.
+Her har vi aftalt discord og messenger
+Behøver ikke nødvendigvis at så i aftalen, men er en god idé
+Konflikthåndtering
+Vejledersamtale
+Altid cc hele gruppen, hvis der sendes mail til vejleder
+Vær mere specifikke omkring hvad vi skal snakke om
+F.eks. bestemte afsnit af rapporten el.
+Konflikthåndtering, hvor vejlederen skal træde ind og hjælpe med at tage en beslutning, eller nå frem til et kompromis.
+
+Ændre på opstilling af wiki, så logbog og dagsorden står samme sted.
+
+Man må godt lave spillet helt om hvis man ønsker det.
+
+Bliv ved med at spørge sig selv, hvordan ens løsning, løser problemet. Og når man opstiller problemanalysen, skal man blive ved med at spørge “hvorfor er det et problem?”.
+
+Problemformuleringens “niveau” er vigtig. Hvis den er for “nem” eller “smal”, bliver man for hurtigt og nemt færdig, men hvis den er for “svær” eller “bred”, kan man ikke nå at løse den. Når først den er afleveret, kan den ikke laves om. 
+
+Projektgrundlaget skal ikke afleveres
+
+HUSK MAIL OM FREDAGEN
+
+Postersession 8/10
+Hvad går det ud på?
+Alle grupper laver en poser omkring deres problemstilling
+Skal præsenteres foran de andre grupper med samme vejleder
+Der skal være nogle roller i gruppen:
+1 ordstyrer
+1 referent
+2 der præsenterer
+resten er feedbackere
+Under præsentationerne, noterer refferenten ned hvad de andre grupper giver af feedback
+
+Samle alle vores ting under wiki, herunder logbog og evt. link til rapport (google docs)
+
+Spilleramme kommer på senere tidspunkt
+
+
+***
+
 **Tirsdag - Projektarbejde 2**
 * Sted: Ø28-608-3
 * Tidspunkt: 17/09/2019 9:00 - 12
