@@ -1,4 +1,4 @@
-** Tirsdag - Projektarbejde
+** Tirsdag - Projektarbejde **
 * Sted: Ø28-608-3
 * Tidspunkt: 9:00-
 * Forberedelse: 
