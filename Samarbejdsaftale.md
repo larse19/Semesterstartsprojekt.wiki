@@ -40,6 +40,11 @@
    * Dem, der er rutineret i at programmere, skal hjælpe de andre gruppemedlemmer.
    * Alle skal give variabler overskuelige navne og huske at kommentere koderne undervejs så det er let forståeligt. 
 
+**Værktøjer** 
+   * Alt skriftligt arbejde vil foregå på google docs, mens alt arbejde med koder foregår på valgfrit program. 
+     Dog skal alt skriftligt arbejde og koder skrives ind på github. 
+   * På github vil alt vores arbejde komme til at være, det vil sige alt skriftlig arbejde og koder.  
+   * Kommunikation vil foregå på Facebook og Discord. 
 
 **Deadlines**
 
