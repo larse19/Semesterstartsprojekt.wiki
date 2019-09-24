@@ -43,7 +43,7 @@
 **Værktøjer** 
    * Alt skriftligt arbejde vil foregå på google docs, mens alt arbejde med koder foregår på valgfrit program. 
      Dog skal alt skriftligt arbejde og koder skrives ind på github. 
-   * På github vil alt vores arbejde komme til at være, det vil sige alt skriftlig arbejde og koder.  
+   * På github vil alt vores arbejde komme til at være, det vil sige alt skriftligt arbejde, koder og logbog.   
    * Kommunikation vil foregå på Facebook og Discord. 
 
 **Deadlines**
