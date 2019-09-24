@@ -1,4 +1,4 @@
-# Tirsdag 24/09 - Projektarbejde
+## Tirsdag 24/09 - Projektarbejde
 **Sted:** Ø28-608-3
 
 **Tidspunkt:** 9:00-
@@ -14,15 +14,15 @@ Få godkendt samarbejds- og vejlederaftale. Påbegynde problemformulering og -an
 **Referat:**
 Aftalerne er godkendt. Der er nogle små noter:
 * Samarbejdsaftale
-* * Aftale hvilke værktøjer vi bruger til kommunikation osv.
-* * * Her har vi aftalt discord og messenger
-* * * Behøver ikke nødvendigvis at så i aftalen, men er en god idé
-* * * Konflikthåndtering
+  * Aftale hvilke værktøjer vi bruger til kommunikation osv.
+    * Her har vi aftalt discord og messenger
+    * Behøver ikke nødvendigvis at så i aftalen, men er en god idé
+    * Konflikthåndtering
 * Vejledersamtale
-* * Altid cc hele gruppen, hvis der sendes mail til vejleder
-* * Vær mere specifikke omkring hvad vi skal snakke om
-* * * F.eks. bestemte afsnit af rapporten el.
-* * * Konflikthåndtering, hvor vejlederen skal træde ind og hjælpe med at tage en beslutning, eller nå frem til et kompromis.
+  * Altid cc hele gruppen, hvis der sendes mail til vejleder
+  * Vær mere specifikke omkring hvad vi skal snakke om
+    * F.eks. bestemte afsnit af rapporten el.
+    * Konflikthåndtering, hvor vejlederen skal træde ind og hjælpe med at tage en beslutning, eller nå frem til et kompromis.
 
 Ændre på opstilling af wiki, så logbog og dagsorden står samme sted.
 
@@ -41,10 +41,10 @@ Hvad går det ud på?
 * Alle grupper laver en poser omkring deres problemstilling
 * Skal præsenteres foran de andre grupper med samme vejleder
 * Der skal være nogle roller i gruppen:
-* * 1 ordstyrer
-* * 1 referent
-* * 2 der præsenterer
-* * resten er feedbackere
+  * 1 ordstyrer
+  * 1 referent
+  * 2 der præsenterer
+  * resten er feedbackere
 * Under præsentationerne, noterer refferenten ned hvad de andre grupper giver af feedback
 
 Samle alle vores ting under wiki, herunder logbog og evt. link til rapport (google docs)
@@ -54,7 +54,7 @@ Spilleramme kommer på senere tidspunkt
 
 ***
 
-**Tirsdag 17/09 - Projektarbejde 2**
+## Tirsdag 17/09 - Projektarbejde 2
 * Sted: Ø28-608-3
 * Tidspunkt: 17/09/2019 9:00 - 12
 * Forberedelse til næste gang: 
@@ -71,7 +71,7 @@ Kan være vi får mere tid hen af semesteret. Kode relateret ting i samarbejdsaf
 ***
 
 
-**Tirsdag 10/09 - Projektarbejde**
+## Tirsdag 10/09 - Projektarbejde
 
 * Sted: Ø28-608-3
 
