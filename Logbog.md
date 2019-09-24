@@ -38,14 +38,14 @@ HUSK MAIL OM FREDAGEN
 
 Postersession 8/10
 Hvad går det ud på?
-Alle grupper laver en poser omkring deres problemstilling
-Skal præsenteres foran de andre grupper med samme vejleder
-Der skal være nogle roller i gruppen:
-1 ordstyrer
-1 referent
-2 der præsenterer
-resten er feedbackere
-Under præsentationerne, noterer refferenten ned hvad de andre grupper giver af feedback
+* Alle grupper laver en poser omkring deres problemstilling
+* Skal præsenteres foran de andre grupper med samme vejleder
+* Der skal være nogle roller i gruppen:
+* * 1 ordstyrer
+* * 1 referent
+* * 2 der præsenterer
+* * resten er feedbackere
+* Under præsentationerne, noterer refferenten ned hvad de andre grupper giver af feedback
 
 Samle alle vores ting under wiki, herunder logbog og evt. link til rapport (google docs)
 
