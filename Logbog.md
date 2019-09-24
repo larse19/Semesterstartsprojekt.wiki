@@ -1,10 +1,10 @@
-**Tirsdag - Projektarbejde
-*Sted: Ø28-608-3
-*Tidspunkt: 9:00-
-*Forberedelse: 
-*Dagsorden: Få godkendt samarbejds- og vejlederaftale. Påbegynde problemformulering og -analyse og idégenerering.
-*Tilstede: Lasse, Anders, Samuel, Danny
-*Referat: 
+** Tirsdag - Projektarbejde
+* Sted: Ø28-608-3
+* Tidspunkt: 9:00-
+* Forberedelse: 
+* Dagsorden: Få godkendt samarbejds- og vejlederaftale. Påbegynde problemformulering og -analyse og idégenerering.
+* Tilstede: Lasse, Anders, Samuel, Danny
+* Referat: 
 Aftalerne er godkendt. Der er nogle små noter:
 Samarbejdsaftale
 Aftale hvilke værktøjer vi bruger til kommunikation osv.
