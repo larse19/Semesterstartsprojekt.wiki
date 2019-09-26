@@ -5,7 +5,7 @@
   * Omfang
 * Færdiggørelse af problemformulering og poster
 
-**Vejlederen forberedelse**
+**Vejlederens forberedelse**
 * Kig vores løsningsforslag igennem
 
 **Gruppens forberedelse:**
