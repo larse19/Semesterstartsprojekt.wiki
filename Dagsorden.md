@@ -1,6 +1,12 @@
 # Tirsdag d. 01/10/2019
 **Dagsorden**
+* Hjælp til udarbejdelse af problemformulering
+  * Hvad skal vi have med 
+  * Omfang
 * Færdiggørelse af problemformulering og poster
+
+**Vejlederen forberedelse**
+* Kig vores løsningsforslag igennem
 
 **Gruppens forberedelse:**
 * Læs kapitel 3 i Projekt og Rapporter om problemformulering
