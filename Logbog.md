@@ -1,4 +1,4 @@
-## Tirsdag 24/09 - Projektarbejde
+## Tirsdag 01/10 - Projektarbejde
 **Sted:** Ø28-608-3
 
 **Tidspunkt:** 9:00-
