@@ -25,7 +25,7 @@
 
 **Organisering ved møder**
    * Til hvert vejledermøde skal der findes en referent og en ordstyrer, og det går på runde, og gælder en hel uge.
-   * Referenter går på følgende rækkefølge:
+   * Referenter går på følgende rækkefølge (Ordfører er den som skal være referent ugen efter):
       * Anders
       * Danny
       * Samuel
