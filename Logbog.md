@@ -35,6 +35,8 @@ Fredag d. 11/10-2019 skal vores poster afleveres og den kan ikke rettes længere
 
 Alt hvad vi har lige nu skal på posteren, hvor vi får feedback til forbedringer på tirsdag, som kan rettes indtil fredag. 
 
+Til postersession præsenterer Anders og Lasse, mens Samuel er referent og Vincent er ordstyrer. Resten laver feedback. 
+
 
 ***
 
