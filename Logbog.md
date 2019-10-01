@@ -4,7 +4,7 @@
 **Tidspunkt:** 9:00-
 
 **Forberedelse:**  
- Være forberedt på postersession d.08/10-2019 
+ Være forberedt på postersession d. 08/10-2019 
 
 **Dagsorden:**  
  Færdiggørelse af problemformulering/problemanalyse samt færdiggøre vores poster mm. så vi er klar til postersession. 
