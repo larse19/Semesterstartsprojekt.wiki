@@ -28,13 +28,12 @@ Posteren skal være vores grundlag, som der bliver taget udgangspunkt i gennem v
 
 Tegnes et gantt diagram over vores tidsplan, der kan være på posteren under tidsplan afsnittet. Behøver ikke nødvendigvis være et gantt diagram. 
 
-Der skal være tekst, fordi de andre grupper kommer til at læse det, men der skal også være diagrammer og billeder, så der bliver noget visuelt. Så det ikke bare bliver en masse tekst, der skal læses og intet at vise. 
+Der skal være tekst på posteren, fordi andre grupper kommer til at læse det, men der skal også være diagrammer og billeder, så der bliver noget visuelt. Det skal ikke bare være masse tekst, der skal læses og hvor der er intet at vise. 
 
 Vores problemanalyse samt problemformuleringen skrives på vores poster
 Fredag d. 11/10-2019 skal vores poster afleveres og den kan ikke rettes længere, men vores poster til tirsdag kan ændres på indtil fredag. 
 
-Alt hvad vi har lige nu skal på posteren, hvor vi får feedback til forbedringer til når den endelige poster skal afleveres 11/10-2019 
-
+Alt hvad vi har lige nu skal på posteren, hvor vi får feedback til forbedringer på tirsdag, som kan rettes indtil fredag. 
 
 
 ***
