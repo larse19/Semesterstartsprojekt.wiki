@@ -32,7 +32,7 @@
       * Vincent
       * Emma
       * Lasse
-      * Referenten står også for logbog
+   * Referenten står også for logbog
 
 **Arbejdsfordeling**
    * Vi skal hver især finde vores rolle i gruppen, men stadig bidrage til alle de forskellige områder i projektet. Dermed 
