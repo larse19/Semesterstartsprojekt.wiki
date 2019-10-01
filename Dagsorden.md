@@ -1,3 +1,10 @@
+# Tirsdag d. 08/10/2019
+**Dagsorden**
+* Fremlægge posteren til postersessionen
+* Være forberedt til postersessionen
+
+***
+
 # Tirsdag d. 01/10/2019
 **Dagsorden**
 * Hjælp til udarbejdelse af problemformulering
