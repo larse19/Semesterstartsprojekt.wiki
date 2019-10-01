@@ -1,7 +1,8 @@
 # Tirsdag d. 08/10/2019
 **Dagsorden**
-* Fremlægge posteren til postersessionen
 * Være forberedt til postersessionen
+* Fremlægge posteren til postersessionen
+
 
 ***
 
