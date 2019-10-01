@@ -3,6 +3,48 @@
 
 **Tidspunkt:** 9:00-
 
+**Forberedelse:**  
+ Være forberedt på postersession d.08/10-2019 
+
+**Dagsorden:**  
+ Færdiggørelse af problemformulering/problemanalyse samt færdiggøre vores poster mm. så vi er klar til postersession. 
+
+**Tilstede:**  Alle
+
+**Referat:**  
+Vi skal finde ud af hvilket konkret problem, der skal løses. Lave en præcis problemformulering, der fortæller netop om hvilket problem, der bliver løst med vores spil. 
+Finde ud af hvad spillets formål er, om det er håndteringen af fødevarer eller om det er håndteringen af donationer eller noget helt tredje. 
+
+Finde ud af hvad det egentlige problem er lige nu. Finde artikler, statistikker osv, der understøtter dette. Dokumentere hvorfor vores valgte problem netop er et problem. 
+
+Sætte al vores tekst i struktur til grundlag af en rapport, altså stille og roligt at begynde på vores rapport. 
+
+Vi kan gøre brug af  undersøgelser som er lavet af andre til at støtte vores projekt. 
+
+
+Posteren: 
+Overordnede metoder vælges til posteren. Metoder osv. kan ændres når vi når længere frem i tidsplanen til analysefasen, hvis vi eksempelvis finder ud af at forskellige ting ikke hænger sammen eller kan lade sig gøre. 
+Posteren skal være vores grundlag, som der bliver taget udgangspunkt i gennem vores forløb. 
+
+Tegnes et gantt diagram over vores tidsplan, der kan være på posteren under tidsplan afsnittet. Behøver ikke nødvendigvis være et gantt diagram. 
+
+Der skal være tekst, fordi de andre grupper kommer til at læse det, men der skal også være diagrammer og billeder, så der bliver noget visuelt. Så det ikke bare bliver en masse tekst, der skal læses og intet at vise. 
+
+Vores problemanalyse samt problemformuleringen skrives på vores poster
+Fredag d. 11/10-2019 skal vores poster afleveres og den kan ikke rettes længere, men vores poster til tirsdag kan ændres på indtil fredag. 
+
+Alt hvad vi har lige nu skal på posteren, hvor vi får feedback til forbedringer til når den endelige poster skal afleveres 11/10-2019 
+
+
+
+***
+
+
+## Tirsdag 24/09 - Projektarbejde
+**Sted:** Ø28-608-3
+
+**Tidspunkt:** 9:00-
+
 **Forberedelse:** 
 
 **Dagsorden:**  
