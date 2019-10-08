@@ -139,5 +139,77 @@ Alle skal skrive kode og rapport for at kunne forsvare det til eksamen.
 Rapporten er mere vigtig end koden da det er det censor læser inden eksamen så det er vigtigt alle har været en del af den.
 Få kigget lidt på samarbejdsaftale og vejlederaftale så det er klar til næste uge.
  
+***
+
+## Uge 41, tirsdag d. 8/10 - Projektarbejde
+
+* U154: 
+
+* Kl. 8-10:
+Forberedelse: 
+
+* Dagsorden: 
+Projekt: Postersession
+
+* Tilstede:  Anders, Danny, Emma, Lasse og Samuel
+
+* Referat:
+Gruppe 21.
+Opstilling:
+Artikel opstilling
+Recyclehero - genbrug - genanvendelse.
+Videnspil
+Metoder:
+Der mangler lidt en fasemodel, der beskriver de faser man arbejder igennem i projektet
+
+Vores gruppe: 22
+Spørgsmål:
+“Er det den bedste måde?”,  “det er en midlertidig løsning… ved bare at give dem mad”
+“Hvor kommer pengene fra?”
+“Hvem er målgruppen?”
+“Hvorfor har vi tidsplan fra starten?” (man kan vælge at gøre det fra start eller fra nu af)
+“Forbindelse til world of zuul?”
+(Vi mangler nok en afgrænsning)
+(Opsætning som artikkel med kolonner?)
+Gruppe 23:
+Bæredygtig energi, klima indsats
+Mål 7 + 13
+Metoder
+De deler sig i 2 og arbejder med forskellige dele
+Fasemodel
+
+(Vi skal huske på at lave et spil der er realistisk og som skal holde rammen inden for et eller flere bestemte FN mål - Det skal være fokuseret og og velargumenteret)
+
+Spil ikke klargjort
+
+Meget brødtekst
+
+Gruppe 24:
+Miljøvenlig energi
+global opvarmning
+Et spil om at bygge egen solcelle
+Mangel på viden
+rummene er viden
+“Oplysningsspil”
+Måske, spørgsmål - svar.
+Forskellige items alt efter svar og handlinger
+Metoder
+Hvilke metoder valgt
+mangel på faser
+Målgruppen
+den enkelte
+
+Gruppe: 25:
+Bæredygtige byer 
+Læringsspil
+Forskellige rum der repræsenterer byen
+Misinformation
+Indeholder parametre der repræsenterer bæredygtighed
+Fokus på info om bæredygtighed
+Posterens illustrative fremstilling har et særligt indtryk.
+Den er sort med hvid skrift og noget pink + orange
+
+***
+
 kejo@mmmi.sdu.dk 
 ***
