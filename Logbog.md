@@ -145,15 +145,19 @@ Få kigget lidt på samarbejdsaftale og vejlederaftale så det er klar til næst
 
 * U154: 
 
-* Kl. 8-10:
-Forberedelse: 
+* Tidspunkt:
+Kl. 8-10
+
+* Forberedelse: 
 
 * Dagsorden: 
+
 Projekt: Postersession
 
 * Tilstede:  Anders, Danny, Emma, Lasse og Samuel
 
 * Referat:
+
 Gruppe 21.
 Opstilling:
 Artikel opstilling
