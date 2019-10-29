@@ -1,3 +1,13 @@
+# Tirsdag d. 22/10/2019
+**Dagsorden**
+* Brainstorm
+* Skrive ned funktionelle specifikationer
+* Lave UML diagrammer
+* Kode spillet og sørge for at det er tekstbaseret
+
+
+***
+
 # Tirsdag d. 08/10/2019
 **Dagsorden**
 * Være forberedt til postersessionen
