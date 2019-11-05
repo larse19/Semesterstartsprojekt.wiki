@@ -3,7 +3,7 @@
 * Samuel: Tilføje cook commands og implementere dem i game
 * Anders: Implementere customer commands. Clean room klasse. Clean animal. getScoreboard() i game
 * Danny: Kig på Rapport
-* Vincent: Koge 20-25 min
+* Vincent: Koge 20-25 min then add global commands (se inventory, se recipees osv.)
 * Lasse: Robusthed. 
 * Emma: Recipees
 
