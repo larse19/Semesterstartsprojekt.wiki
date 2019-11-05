@@ -2,6 +2,7 @@
 **Dagsorden**  
 Skal være klar:
 * Alle: Lav navne om på alle items og objekter, så de kun består af små bogstaver  
+
 * Samuel: Tilføje cook commands og implementere dem i game
 * Anders: Implementere customer commands. Clean room klasse. Clean animal. getScoreboard() i game
 * Danny: Kig på Rapport
