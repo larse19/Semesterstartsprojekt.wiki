@@ -1,3 +1,49 @@
+## Tirsdag 5/11 - Projektarbejde
+**Sted:** Ø28-608-3
+**Tidspunkt:** 9:00-14:00
+**Forberedelse:**  
+ Kode hjemme og gøre klar til fremlæggelsen af tekstbaseret kode.
+
+**Dagsorden:**  
+ Få lavet de sidste klasser og alle funktionaliterne og få merget det sammen.
+
+**Tilstede:**  Lasse, Anders, Samuel, Danny, Vincent og Emma
+
+**Referat:**  
+ Få fikset logbog og dagsordenen inden næste gang.
+
+
+## Tirsdag  29/10- Projektarbejde
+**Sted:** Ø28-608-3
+**Tidspunkt:** 9:00-15:00
+**Forberedelse:**  
+ Kode derhjemme
+
+**Dagsorden:**  
+  Få lavet stort set alle klasser.
+
+**Tilstede:**  Lasse, Anders, Samuel, Danny, Vincent og Emma
+
+**Referat:**  
+
+
+
+
+## Tirsdag 22/10- Projektarbejde
+**Sted:** Ø28-608-3
+**Tidspunkt:** 9:00-15:00
+**Forberedelse:**  
+
+**Dagsorden:**  
+ Få lavet UML diagram og begynde på at kode
+
+**Tilstede:** Lasse, Anders, Samuel, Danny, Vincent og Emma
+
+**Referat:**  
+ 
+
+
+
 ## Tirsdag 01/10 - Projektarbejde
 **Sted:** Ø28-608-3
 
