@@ -4,7 +4,7 @@
 * Anders: Implementere customer commands. Clean room klasse. Clean animal
 * Danny: Kig på Rapport
 * Vincent: Koge 20-25 min
-* Lasse: Robusthed. Fix Game
+* Lasse: Robusthed. Fix Game (bla. tilføj getScoreboard())
 * Emma: Recipees
 
 ***
