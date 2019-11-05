@@ -6,7 +6,7 @@
 
 # Tirsdag d. 29/10 2019
 **Dagsorden**
-* Oprettelse af klasser og funktionalitet i kode *
+* Oprettelse af klasser og funktionalitet i kode
 
 ***
 
