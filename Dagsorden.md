@@ -4,6 +4,12 @@
 
 ***
 
+# Tirsdag d. 29 oktober 2019
+**Dagsorden**
+* Oprettelse af klasser og funktionalitet i kode *
+
+***
+
 # Tirsdag d. 22/10/2019
 **Dagsorden**
 * Brainstorm
