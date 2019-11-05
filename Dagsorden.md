@@ -1,3 +1,14 @@
+# Torsdag d. 7/11/2019
+**Dagsorden**
+* Samuel: Tilføje cook commands og implementere dem i game
+* Anders: Implementere customer commands. Clean room klasse. Clean animal
+* Danny: Kig på Rapport
+* Vincent: Koge 20-25 min
+* Lasse: Robusthed. Fix Game
+* Emma: Recipees
+
+***
+
 # Tirsdag d. 5/11/2019
 **Dagsorden**
 * Samle de forskellige klasser og lav første udkast til 1. itteration
