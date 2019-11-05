@@ -4,7 +4,7 @@ Skal være klar:
 * Alle: Lav navne om på alle items og objekter, så de kun består af små bogstaver  
 
 * Samuel: Tilføje cook commands og implementere dem i game
-* Anders: Implementere customer commands. Clean room klasse. Clean animal. getScoreboard() i game
+* Anders: Implementere customer commands. Clean room klasse. Clean animal. getScoreboard() i game. Ændre inventory kapacitet
 * Danny: Kig på Rapport
 * Vincent: Koge 20-25 min then add global commands (se inventory, se recipees osv.)
 * Lasse: Robusthed. implementer opdatering af gametick
