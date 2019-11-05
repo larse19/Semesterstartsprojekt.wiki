@@ -1,3 +1,9 @@
+# Tirsdag d. 5/11/2019
+**Dagsorden**
+* Samle de forskellige klasser og lav første udkast til 1. itteration
+
+***
+
 # Tirsdag d. 22/10/2019
 **Dagsorden**
 * Brainstorm
