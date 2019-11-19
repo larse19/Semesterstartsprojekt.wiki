@@ -1,3 +1,19 @@
+## Tirsdag 19/11 - Projektarbejde
+**Sted:** Ø28-608-3
+**Tidspunkt:** 9:00-14:00
+**Forberedelse:**  
+
+**Dagsorden:**  
+Idégenerering om layout og udseende for itereation 2. Oprettelse af nyt repository og begyndelse af implementering i JavaFX
+
+**Tilstede:**  Lasse, Anders, Samuel, Danny og Emma
+
+**Referat:**  
+Vejleder var syg, så vi sad og arbejde hele tiden. Vi fik oprettet en nyt repository og begyndte på at opbygge nogle scener i scene builder. Vi fik også lavet nogle af de grafiske elementer og skrevet noget rapport.
+
+
+***
+
 ## Tirsdag 5/11 - Projektarbejde
 **Sted:** Ø28-608-3
 **Tidspunkt:** 9:00-14:00
@@ -26,7 +42,7 @@
 
 **Referat:**  
 
-
+***
 
 
 ## Tirsdag 22/10- Projektarbejde
