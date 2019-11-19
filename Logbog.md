@@ -28,6 +28,7 @@ Vejleder var syg, så vi sad og arbejde hele tiden. Vi fik oprettet en nyt repos
 **Referat:**  
  Få fikset logbog og dagsordenen inden næste gang.
 
+***
 
 ## Tirsdag  29/10- Projektarbejde
 **Sted:** Ø28-608-3
