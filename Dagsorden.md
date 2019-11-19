@@ -1,7 +1,7 @@
 # Tirsdag. 26/11/2019
 **Dagsorden**  
 
-* Til Kenneth: Kig gerne på vores nye repository: hunger games v2 (inv sendt til samme mail som denne).
+* Til Kenneth: Kig gerne på vores nye repository: hunger games v2 (invitation sendt til samme bruger, som på dette repo).
 
 Skal være klar:
 
