@@ -1,3 +1,21 @@
+# Tirsdag. 26/11/2019
+**Dagsorden**  
+
+* Til Kenneth: Kig gerne på vores nye repository (inv sendt til samme mail som denne).
+
+Skal være klar:
+
+* Alle: Rapport
+
+* Samuel: Rapport
+* Anders: Første udkast til layout af alle rum + navigation. evt. implementere Barn i AnimalController
+* Danny: Rapport
+* Vincent: Rapport
+* Lasse: Domain
+* Emma: Grafiske elementer
+
+***
+
 # Torsdag d. 7/11/2019
 **Dagsorden**  
 Skal være klar:
