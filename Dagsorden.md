@@ -2,8 +2,8 @@
 **Dagsorden**  
 
 * Til Kenneth: Kig gerne på vores nye repository: hunger games v2 (invitation sendt til samme bruger, som på dette repo).
-* * Er det den rigtige måde at opdele den efter 3-lags arkitekturen?
-* * Er der umiddelbart nogle åbenlyse brølere vi har lavet i forhold til hvad der ligger hvor?
+  * Er det den rigtige måde at opdele den efter 3-lags arkitekturen?
+  * Er der umiddelbart nogle åbenlyse brølere vi har lavet i forhold til hvad der ligger hvor?
 
 Skal være klar:
 
