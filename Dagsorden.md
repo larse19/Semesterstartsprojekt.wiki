@@ -1,4 +1,4 @@
-#Tirsdag. 26/11/2019
+# Tirsdag. 03/12/2019
 **Dagsorden**
 
 * Til Kenneth:
