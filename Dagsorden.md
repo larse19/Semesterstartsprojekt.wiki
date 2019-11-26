@@ -1,3 +1,11 @@
+#Tirsdag. 26/11/2019
+**Dagsorden**
+
+* Til Kenneth:
+  * Hvad skal der stå i afsnittet: Begrebsdefinitioner, teori og fagligt vidensgrundlag?
+
+***
+
 # Tirsdag. 26/11/2019
 **Dagsorden**  
 
