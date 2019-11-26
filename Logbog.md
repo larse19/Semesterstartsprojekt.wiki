@@ -3,7 +3,8 @@
 **Tidspunkt:** 9:00-14:00
 **Forberedelse:**  
 
-**Dagsorden:**  
+**Dagsorden:**
+Arbejde med rapport og GUI  
 
 
 **Tilstede:**  Vincent, Anders, Samuel, Danny og Emma
