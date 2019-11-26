@@ -4,6 +4,22 @@
 **Forberedelse:**  
 
 **Dagsorden:**  
+
+
+**Tilstede:**  Vincent, Anders, Samuel, Danny og Emma
+
+**Referat:**  
+Vi skulle få styr på metode og analyse del af hvordan vi kom frem til UML osv. Vi skulle ordne sidetal. Skifte vores kodebaggrund fra sort til hvid, så screenshotsene af koden bliver nemmere at læse når man printer ud.
+
+
+***
+
+## Tirsdag 19/11 - Projektarbejde
+**Sted:** Ø28-608-3
+**Tidspunkt:** 9:00-14:00
+**Forberedelse:**  
+
+**Dagsorden:**  
 Idégenerering om layout og udseende for itereation 2. Oprettelse af nyt repository og begyndelse af implementering i JavaFX
 
 **Tilstede:**  Lasse, Anders, Samuel, Danny og Emma
