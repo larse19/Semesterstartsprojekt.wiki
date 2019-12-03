@@ -1,3 +1,12 @@
+# Onsdag. 10/12/2019
+**Dagsorden**
+
+*Til Kenneth:
+  * Spørgsmål til rapport:
+    * Projektforløb, hvad skal afsnittet indeholde?
+    * Test afsnittet?
+    ...
+
 # Tirsdag. 03/12/2019
 **Dagsorden**
 
