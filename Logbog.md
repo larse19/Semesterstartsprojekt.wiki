@@ -1,3 +1,24 @@
+## Tirsdag 3/12 - Projektarbejde
+**Sted:** Ø28-608-3
+**Tidspunkt:** 9:00-12:00
+**Forberedelse:**  
+
+**Dagsorden:**
+Forsætte arbejdet med rapport og små rettelser på GUI  
+
+
+**Tilstede:**  Vincent, Anders, Samuel, Lasse og Emma
+
+**Referat:**  
+Vidensgrundlag afsnittet – Bruge bogen projekter og rapport på tekniske uddannelser side 221.
+ - De to HV spørgsmål
+Afgrænsning, problemformulering, analyse design – hvordan vi har kommet til vores løsning
+World of zuul – gemme evt room eller game for at bevare noget af det udleverede kode.
+ - Argumenter i rapporten for hvorfor vi har ændret kode og simplificert det.
+Design delen 
+ - Hvordan er vi kommet fra UML diagram 1 til 2?
+
+
 ## Tirsdag 19/11 - Projektarbejde
 **Sted:** Ø28-608-3
 **Tidspunkt:** 9:00-14:00
