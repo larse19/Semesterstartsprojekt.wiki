@@ -1,11 +1,18 @@
 # Onsdag. 10/12/2019
 **Dagsorden**
 
-*Til Kenneth:
+* Til Kenneth:
   * Spørgsmål til rapport:
     * Projektforløb, hvad skal afsnittet indeholde?
     * Test afsnittet?
-    ...
+ 
+Skal arbejdes på derhjemme:
+* Anders: Refactor inventory system til at bestå af Items. Implementer storefront. Rapport: implementering
+* Vincent: div rapport ting, test afsnit, når kode er "færdig". Grafik: Inventory icons.
+* Samuel: Rapport: teori, afgrænsning
+* Emma: Design afsnit. grafik: Minimap, storefront og kunder.
+* Danny: You do you, honey booboo
+* Lasse: Få styr på account, score, hp osv. Rapport: analyse.
 
 # Tirsdag. 03/12/2019
 **Dagsorden**
