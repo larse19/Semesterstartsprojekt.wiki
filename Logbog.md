@@ -1,3 +1,4 @@
+## Tirsdag 10/12 - Projektarbejde
 **Sted:** Ø28-608-3
 **Tidspunkt:** 9:00 - 14:00
 **Forberedelse:**  
