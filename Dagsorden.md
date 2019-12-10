@@ -1,4 +1,14 @@
-# Onsdag. 10/12/2019
+# Tirsdag. 17/12/2019
+**Dagsorden**
+
+* Til Kenneth:
+  * Spørgsmål til rapport:
+    * Bilag: "Oversigt over kildekode" hvad skal der stå her?
+    * Læs meget gerne vores rapport igennem
+
+***
+
+# Tirsdag. 10/12/2019
 **Dagsorden**
 
 * Til Kenneth:
