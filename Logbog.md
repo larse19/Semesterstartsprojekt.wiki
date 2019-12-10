@@ -12,7 +12,7 @@
 
 **Referat:**  
 I forhold til projektforløbet kan der stå hvad vi planlagde at gøre i starten, og hvad vi endte med at gøre. En evt. sammenligning med tidsplan/logbog?
-I testafsnittet, sker der evalueringen af spillet. Brugerundersøgelse, hvor vi selv kan "lege" bruger, der tester spillet og give feedback. 
+I testafsnittet sker der evalueringen af spillet. Brugerundersøgelse, hvor vi selv kan "lege" bruger, der tester spillet og give feedback. 
 Brugervejledning, beskrive hvad der skal gøres for at spillet kan køres, så eksempelvis at censoren kan køre spillet. Evt. skrive hvilken version af java, der skal installeres for at kunne køres. Screenshots af selve spillet, der beskriver funktionaliteten af de forskellige knapper.  
 
 Kenneth har 3 ting til os:
