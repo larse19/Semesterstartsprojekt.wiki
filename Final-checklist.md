@@ -1,4 +1,4 @@
 * Samme skrifttype og -størrelse
-* Tjek for manglende billeder os screenshots
-* Tjek for <placeholder>
+* Tjek for manglende billeder og screenshots
+* Tjek for placeholder
 * 
