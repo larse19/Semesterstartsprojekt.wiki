@@ -6,6 +6,7 @@
     * Bilag: "Oversigt over kildekode" hvad skal der stå her?
     * Læs meget gerne vores rapport igennem
     * Skal vi snakke om "SceneSwitcher" i implementering? (uddybes tirsdag)
+    * Er "Ændringer fra iteration 1" nødvændig?
 
 ***
 
