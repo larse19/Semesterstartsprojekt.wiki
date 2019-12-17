@@ -1,3 +1,51 @@
+## Tirsdag 17/12 - Projektarbejde
+**Sted:** Ø28-608-3
+**Tidspunkt:** 9:00 - 
+**Forberedelse:**  
+ Arbejde på rapporten
+
+**Dagsorden:**  
+- Rapportskrivning
+
+**Tilstede:** Alle 
+
+**Referat:**  
+Oversigt over Kildekode:
+Lave en tegning over kildekode. F.eks. pakker og hvordan det er sat op i netbeans. Vis forskellen mellem iteration 1 og 2. Strukturen for hvordan klasserne er delt op. Så hvordan man finder rundt i kildekoden.
+
+Sceneswitcher:
+Skriv at den er autogeneret
+
+Ændringer mellem iterationer:
+Skriv gerne om ændring af strukturen (3-lags arkitektur).
+
+Der mangler afsnit om brugergrænsefladedesign
+
+Problemformuering skal under analysen, så den giver mere mening
+
+Design:
+Ansvarsområde for klasserne, hvad de kan, frem for hvad de indeholder.
+
+Implementering:
+Introduktion med hvordan koden hænger sammen, og så nævn at de kommende kodestykker er eksempler på vigtig kode.
+
+Procesevaluering:
+Ca ½ side hver om hvordan vi mener processen for projektet har været, og hvad man føler man har kunne byde på i gruppen osv. Og til sidst en 2 siders opsummering
+
+Afgrænsning:
+Skriv om hvorfor vi har fravalgt div. ting. F.eks. ud fra målgruppen. Mere om hvad vi har skåret fra, end hvad vi har taget med.
+
+Generelt mere flydende sammenhæng mellem afsnittene
+
+Eksamen:
+Hav gerne en rækkefølge klar, for hvem der skal op hvornår
+Hav noget klar som i gerne vil snakke om, under den individuelle eksamination
+Hav rapporten med ind, enten udprintet eller på pc
+Hav viden om alle fagbegreberne brugt i rapporten, så du kan besvare alle spørgsmål om dem
+Sig aldrig ”den del var jeg ikke med til”, så heller sig ”skal lige have den genopfrisket” og så læs afsnittet hurtigt.
+
+***
+
 ## Tirsdag 10/12 - Projektarbejde
 **Sted:** Ø28-608-3
 **Tidspunkt:** 9:00 - 14:00
