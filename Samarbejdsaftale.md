@@ -59,9 +59,9 @@
 
 | Kontaktoplysninger |                                          |
 |--------------------|------------------------------------------|
-| Anders             | larse19@student.sdu.dk   +45 21 30 22 16 |
-| Emma               | embov17@student.sdu.dk   +45 42 79 13 42 |
-| Lasse              | lasch19@student.sdu.dk   +45 42 72 99 02 |
-| Vincent            | vibjo16@student.sdu.dk   +45 42 16 55 73 |
-| Danny              | daly19@student.sdu.dk   +45 40 81 71 06  |
-| Samuel             | sanjr19@student.sdu.dk  +45 52 70 09 42  |
+| Anders             | larse19@student.sdu.dk |
+| Emma               | embov17@student.sdu.dk  |
+| Lasse              | lasch19@student.sdu.dk  |
+| Vincent            | vibjo16@student.sdu.dk    |
+| Danny              | daly19@student.sdu.dk    |
+| Samuel             | sanjr19@student.sdu.dk  |
